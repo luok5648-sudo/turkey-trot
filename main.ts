@@ -1,12 +1,13 @@
-// A working turkey-run-game-01 entry (Node 22, standard library only): the game is this directory's
+// Turkey Trot for make.fun's turkey-run-game-01 (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Turkey Dodge, a
-// plain 2D canvas game where a turkey dodges the carving knives falling at it and catches corn, with a
-// title screen, score, lives and levels, game over and restart, flat colours and no sound. Build your
-// own turkey escape game (any genre: a runner, stealth, an arcade game; any library you vendor under
-// game/, or none), put your 3 or 4 PNG or JPEG screenshots
+// judge reads, with the vendored make.fun library. Turkey Trot is a side-scrolling auto-runner:
+// the turkey runs right on its own, Space jumps fences, ovens and mud pits, Down ducks the
+// swinging carving knives, eating corn scores (50, golden corn 150), 3 lives, and the farmer
+// chases from behind and closes in on every hit or mud patch; reaching the forest at 1500 m
+// means ESCAPED. Title, score, caught and escaped screens, synthesized sound, and seeded runs
+// that play out identically every time. Put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
